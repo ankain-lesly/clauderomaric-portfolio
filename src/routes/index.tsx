@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import heroBusiness from "@/assets/hero-business.jpg";
 import heroCreative from "@/assets/hero-creative.jpg";
-import profileService from "@/assets/profile-service.jpg";
+import profileService from "@/assets/portrait.jpg";
 import portfolioFeatured from "@/assets/portfolio-featured.jpg";
 import portrait from "@/assets/portrait.jpg";
 import { SiteNav, WhatsAppFab, SiteFooter } from "@/components/site-nav";
@@ -20,6 +20,12 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: "Business strategy meets cinematic production." },
       { property: "og:image", content: profileService },
       { name: "twitter:image", content: profileService },
+      { name: "theme-color", content: "#f20000" },
+      { rel: "manifest", href: "/site.webmanifest" },
+      { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32x32.png" },
+      { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16x16.png" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+      { rel: "shortcut icon", href: "/favicon.ico" },
     ],
   }),
   component: Home,

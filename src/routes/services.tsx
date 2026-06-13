@@ -6,9 +6,16 @@ export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
       { title: "Services — Claude Romaric" },
-      { name: "description", content: "Five pillars of practice: business planning, photo & video editing, enlargements, screenwriting, and music counseling." },
+      {
+        name: "description",
+        content:
+          "Five pillars of practice: business planning, photo & video editing, enlargements, screenwriting, and music counseling.",
+      },
       { property: "og:title", content: "Services — Claude Romaric" },
-      { property: "og:description", content: "Five pillars of practice across business and creative." },
+      {
+        property: "og:description",
+        content: "Five pillars of practice across business and creative.",
+      },
     ],
   }),
   component: ServicesPage,
@@ -20,7 +27,9 @@ function ServicesPage() {
       <SiteNav />
       <header className="pt-32 md:pt-40 pb-16 md:pb-24 px-6 border-b border-border">
         <div className="max-w-screen-xl mx-auto">
-          <p className="font-mono text-[10px] uppercase tracking-widest text-primary mb-6">[ Catalog / 5 Pillars ]</p>
+          <p className="font-mono text-[10px] uppercase tracking-widest text-primary mb-6">
+            [ Catalog / 5 Pillars ]
+          </p>
           <h1 className="font-display text-5xl md:text-8xl uppercase leading-[0.9] tracking-tight max-w-4xl">
             A discipline for every dimension.
           </h1>
@@ -30,9 +39,14 @@ function ServicesPage() {
       <section className="px-6">
         <div className="max-w-screen-xl mx-auto divide-y divide-border">
           {services.map((s) => (
-            <article key={s.n} className="grid grid-cols-1 md:grid-cols-12 gap-8 py-12 md:py-20 group">
+            <article
+              key={s.n}
+              className="grid grid-cols-1 md:grid-cols-12 gap-8 py-12 md:py-20 group"
+            >
               <div className="md:col-span-2">
-                <span className="font-mono text-primary text-xs tracking-widest">{s.n} / {s.pillar}</span>
+                <span className="font-mono text-primary text-xs tracking-widest">
+                  {s.n} / {s.pillar}
+                </span>
               </div>
               <div className="md:col-span-6">
                 <h2 className="font-display text-4xl md:text-6xl uppercase leading-none group-hover:text-primary transition-colors">
